@@ -1,8 +1,8 @@
-https://files.cdn-files-a.com/uploads/11058248/normal_688dd08315b9f.jpg
-
 Let’s be actual: your HVAC machine isn’t something you think about each day, till it stops working on a blazing summer afternoon or a freezing winter night. That’s where [**Annual HVAC Maintenance**](https://platinumcomfortcare.com/service/hvac-maintenance-agreement/) will become a homeowner’s first-class buddy. With just a piece of consistent care, you may sidestep high-priced maintenance, breathe cleaner air, and keep your health bills from skyrocketing.
 
 This tick list isn’t just for the HVAC-obsessed — it’s for any homeowner who needs their heating and cooling system to go for walks like a nicely-oiled machine all 12 months long.
+
+![](https://platinumcomfortcareus.bcz.com/c/u/Vn/gu/n-Sy8q/7jrBgusfLvpPR4QXYP_eeW8vWo0H5iFxGQTydJhyyyo/imgi_23_HVAC-Maintenance.jpg)
 
 **Why Maintenance Matters More Than You Think**
 
